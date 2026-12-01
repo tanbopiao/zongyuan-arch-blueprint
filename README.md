@@ -71,3 +71,7 @@ This is a **blueprint**, not a turnkey service. The value is the architecture: h
 ## License
 
 MIT
+
+---
+
+*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 体系主页：[github.com/tanbopiao](https://github.com/tanbopiao)*
